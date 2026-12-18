@@ -4,6 +4,8 @@ All notable changes to the ISS Overhead integration for Gladys Assistant.
 
 ## [Unreleased]
 
+## [0.5.3] - 2026-12-18
+
 ### Security
 
 - The Docker image is now based on Alpine 3.25, which fixes the BusyBox and
